@@ -29,7 +29,9 @@ A responsive front-end clone of Spotify built using HTML and CSS. This project r
 
 ## Preview
 
-![Project screenshot](./Assets/Spotify_clone.png)
+## 📸 Preview
+
+![Spotify Clone Preview](./Assests/Spotify%20Clone.jpg)
 
 ## 👨‍💻 Author
 
